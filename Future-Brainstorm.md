@@ -1,0 +1,7 @@
+- Stores to sell stuff
+- Factories make different items not money
+- Advertising -> customers
+- upgrading buildings (different upgrade types: size, productivity, efficiency)
+- Limited space/buy more space (room to build in)
+- Visual representation of world.  
+- Online marketplace adjusts costs of items
